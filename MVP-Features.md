@@ -1,9 +1,9 @@
 EverNoted is a clone of "Evernote" website where users can create notes to keep track of their information. They can also create collection of notes through notebooks and quickly search for particular notes with tags.
 
-1. Notes
+# 1. Notes
 
-2. Notebooks
+# 2. Notebooks
 
-3. Tags
+# 3. Tags
 
-4. Rich-Text Editor
+# 4. Rich-Text Editor
