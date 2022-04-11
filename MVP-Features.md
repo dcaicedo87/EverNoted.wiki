@@ -17,7 +17,7 @@ EverNoted is a clone of "Evernote" website where users can create notes to keep 
 ### 3. Tags
   * Logged-in users can:
     * Create Tags.
-    * Delete Tags.
+    * Read Tags.
     * Delete Tags.
 
 ### 4. Rich-Text Editor
