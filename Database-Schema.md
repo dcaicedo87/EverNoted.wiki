@@ -1,1 +1,2 @@
-![EverNoted DB Schema](https://user-images.githubusercontent.com/13339377/163011124-67bc0855-1107-40b1-96d2-f127e176728f.JPG)
+![EverNoted DB Schema](https://user-images.githubusercontent.com/13339377/163016604-96103f98-b6a2-4a6e-961c-1978b75a03e7.JPG)
+
