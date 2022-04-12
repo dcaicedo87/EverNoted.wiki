@@ -5,5 +5,5 @@
 ![notebooks page](https://user-images.githubusercontent.com/13339377/162877336-3b7b26c3-3382-43b8-aa75-98a97c109040.JPG)
 
 # Tags
-![Tags page](https://user-images.githubusercontent.com/13339377/162877375-d359e312-365e-45d5-bb84-a71dba5fde57.JPG)
+![Tags page](https://user-images.githubusercontent.com/13339377/162987672-7d538650-42c9-47af-832d-07cc10a10e8f.JPG)
 
