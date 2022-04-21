@@ -34,3 +34,7 @@ Backend
 6. To run the React App in development, make sure you are in the `react-app` directory and use the following commands:
    * Run `npm install` to install the relevant packages
    * Run the application from this location using `npm start`
+
+## Features
+
+### Notes
