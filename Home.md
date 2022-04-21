@@ -25,3 +25,12 @@ Backend
 1. Clone this repository ([https://github.com/dcaicedo87/EverNoted](https://github.com/dcaicedo87/EverNoted))
 2. Install dependencies - `pipenv install --dev -r dev-requirements.txt && pipenv install -r requirements.txt`
 3. Create a `.env` file based on the **_.env.example_** with proper settings required for the development environment
+4. Setup PostgreSQL user, password and database and to make sure it matches the **_.env_** file
+5. Get into pipenv, migrate the database, seed the database, and run the flask app using the following commands:
+  * `pipenv shell`
+  * `flask db upgrade`
+  * `flask seed all`
+  * `flask run`
+6. To run the React App in development, make sure you are in the `react-app` directory and use the following commands:
+  * Run `npm install` to install the relevant packages
+  * Run the application from this location using `npm start`
