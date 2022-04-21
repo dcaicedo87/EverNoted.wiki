@@ -27,7 +27,7 @@ Backend
 3. Create a `.env` file based on the **_.env.example_** with proper settings required for the development environment
 4. Setup PostgreSQL user, password and database and to make sure it matches the **_.env_** file
 5. Get into pipenv, migrate the database, seed the database, and run the flask app using the following commands:
-  * `pipenv shell`
+   * `pipenv shell`
   * `flask db upgrade`
   * `flask seed all`
   * `flask run`
