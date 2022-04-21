@@ -10,3 +10,16 @@ Evernoted is built on a React frontend with a Flask backend, using PostgreSQL as
 ## Technologies
 Frontend
 * React
+* Redux
+* Javascript
+* HTML
+* CSS
+
+Backend
+* Flask
+* Python
+* PostgreSQL
+* SQLAlchemy
+
+##Evernoted setup
+1. Clone this repository ([https://github.com/dcaicedo87/EverNoted](https://github.com/dcaicedo87/EverNoted))
