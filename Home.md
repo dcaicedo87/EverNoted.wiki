@@ -9,3 +9,4 @@ Evernoted is built on a React frontend with a Flask backend, using PostgreSQL as
 
 ## Technologies
 Frontend
+* React
