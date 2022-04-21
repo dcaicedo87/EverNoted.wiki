@@ -24,5 +24,5 @@ As a logged-in user...
 # Rich-Text Editing
 As a logged-in user...
 
-* C: I want to be able to create notes in a Rich-Text editor.
+* U: I want to be able to update notes in a Rich-Text editor.
 * R: I want to be able to see how my note's styling will be before submission. 
