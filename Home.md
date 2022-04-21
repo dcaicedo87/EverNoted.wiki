@@ -24,4 +24,4 @@ Backend
 ##Evernoted setup
 1. Clone this repository ([https://github.com/dcaicedo87/EverNoted](https://github.com/dcaicedo87/EverNoted))
 2. Install dependencies - `pipenv install --dev -r dev-requirements.txt && pipenv install -r requirements.txt`
-3. Create a `.env` file based on the .env.example with proper settings required for the development environment
+3. Create a `.env` file based on the ****.env.example**** with proper settings required for the development environment
